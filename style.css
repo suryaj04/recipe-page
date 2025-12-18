@@ -1,0 +1,104 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: hsl(332, 51%, 32%);
+}
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(30, 54%, 90%);
+}
+
+main {
+    width: 700px;
+    background-color: white;
+    padding: 30px;
+    margin-block: 30px;
+    border-radius: 10px;
+}
+
+main img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+main p:nth-child(3):not(.nutrition-table p) {
+    margin-block: 15px;
+}
+
+.preparation-time {
+    padding: 20px;
+    background-color: hsl(330, 100%, 98%);
+    color: hsl(332, 51%, 32%);
+    border-radius: 10px;
+}
+
+.preparation-time h2 {
+    margin-bottom: 10px;
+}
+
+li {
+    color: hsl(30, 10%, 34%);
+    padding-block: 3px;
+}
+
+li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.text-bold {
+    color: hsl(24, 5%, 18%);
+    font-weight: bold;
+}
+
+.ingredients {
+    padding: 20px;
+    border-bottom: 1px solid grey;
+}
+
+
+.ingredients ul {
+    margin-block: 10px;
+}
+
+.instructions {
+    padding: 20px;
+    border-bottom: 1px solid grey;
+}
+.nutrition{
+    padding: 20px;
+}
+.nutrition p{
+    margin-block: 5px;
+}
+.nutrition-table{
+    display: flex;
+    align-items: center;
+}
+.nutrition-table div{
+    width: 50%;
+}
+.nutrition-table p{
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+    padding-bottom: 5px;
+}
+.nutrition-table div:last-child{
+    color: hsl(332, 51%, 32%);
+    font-weight: bolder;
+}
